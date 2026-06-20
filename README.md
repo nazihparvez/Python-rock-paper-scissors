@@ -20,3 +20,5 @@ Main Features:
 --Score Tracking & Breakouts: Tracks points dynamically and breaks the loop the exact second someone hits 3 points.
 
 --Dictionary Mapping: Uses a python dictionary to map your number choices to strings, cuz i tried to keep the code clean but the code is still lengthy.
+
+**** so mainly functions, global variables, try-except and this loop figuring out was crazy but thinkable ToT
